@@ -1,0 +1,411 @@
+
+/* GENEL AYARLAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #101426;
+    color: #e8eaff;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* ÜST ALAN */
+header {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #171d38, #30205c);
+}
+
+header h1 {
+    font-size: 3rem;
+    color: #b69aff;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #65e6dc;
+    font-size: 1.1rem;
+}
+
+/* NAVİGASYON */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+    background-color: #191e35;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #b69aff;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #65e6dc;
+}
+
+/* ANA İÇERİK */
+main {
+    max-width: 1100px;
+    width: 90%;
+    margin: 60px auto;
+    padding: 0 25px;
+}
+
+
+section {
+    margin-bottom: 50px;
+}
+
+h2 {
+    color: #65e6dc;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #805ad5;
+    padding-bottom: 10px;
+}
+
+h3 {
+    color: #b69aff;
+}
+
+/* YETENEKLER */
+ul {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* PROJE KARTLARI */
+.project-card {
+    background-color: #1b2340;
+    border: 1px solid #57428a;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 20px;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    border-color: #65e6dc;
+}
+
+/* İLETİŞİM FORMU */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 450px;
+}
+
+input {
+    padding: 12px;
+    border: 1px solid #57428a;
+    border-radius: 6px;
+    background-color: #1b2340;
+    color: white;
+}
+
+button {
+    padding: 12px;
+    background-color: #805ad5;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #65a9b8;
+}
+
+/* ALT BİLGİ */
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #191e35;
+    color: #a8aecb;
+}
+
+/* MOBİL UYUMLULUK */
+@media (max-width: 600px) {
+    header {
+        padding: 55px 15px;
+    }
+
+    header h1 {
+        font-size: 2.2rem;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    main {
+        padding: 0 18px;
+    }
+}
+
+/* PROJE KARTLARI GRID YERLEŞİMİ */
+#projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+#projects h2 {
+    grid-column: 1 / -1;
+}
+
+#projects .project-card {
+    margin-bottom: 0;
+}
+
+/* PROJECT IMAGE STYLING */
+.project-card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    min-width: 0;
+}
+
+.project-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 18px;
+}
+
+.project-card h3 {
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    margin-bottom: 15px;
+    flex-grow: 1;
+}
+
+.project-card span {
+    color: #65e6dc;
+    font-size: 0.85rem;
+    margin-top: 10px;
+}
+
+.portfolio-link {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 20px;
+}
+
+.portfolio-link a {
+    color: #b69aff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.portfolio-link a:hover {
+    color: #65e6dc;
+}
+
+/* KEYBOARD ACCESSIBILITY */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid #65e6dc;
+    outline-offset: 4px;
+}
+
+/* MOBILE PROJECT LAYOUT */
+@media (max-width: 600px) {
+    #projects {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card img {
+        height: 200px;
+    }
+}
+
+/* HERO SECTION */
+.hero {
+    min-height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 70px 20px;
+    background: linear-gradient(135deg, #171d38, #30205c, #172c48);
+}
+
+.hero-label {
+    color: #65e6dc;
+    letter-spacing: 4px;
+    font-size: 0.85rem;
+    margin-bottom: 15px;
+}
+
+.hero-content h1 {
+    font-size: 3.8rem;
+    margin-bottom: 12px;
+}
+
+.hero-subtitle {
+    color: #c6c9e3;
+    margin-bottom: 30px;
+}
+
+.hero-button {
+    display: inline-block;
+    background-color: #805ad5;
+    color: white;
+    text-decoration: none;
+    padding: 12px 28px;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+
+.hero-button:hover {
+    background-color: #65a9b8;
+}
+
+/* SKILLS GRID */
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 18px;
+}
+
+.skill-item {
+    background-color: #1b2340;
+    border: 1px solid #57428a;
+    border-radius: 10px;
+    padding: 22px;
+    transition: border-color 0.3s;
+}
+
+.skill-item:hover {
+    border-color: #65e6dc;
+}
+
+.skill-item h3 {
+    margin-bottom: 8px;
+}
+
+/* CONTACT FORM */
+#contact form {
+    margin-top: 25px;
+}
+
+#contact textarea {
+    padding: 12px;
+    border: 1px solid #57428a;
+    border-radius: 6px;
+    background-color: #1b2340;
+    color: white;
+    font-family: inherit;
+    resize: vertical;
+}
+
+#contact input:focus,
+#contact textarea:focus {
+    outline: 2px solid #65e6dc;
+    border-color: #65e6dc;
+}
+
+/* FOOTER LINKS */
+footer a {
+    display: inline-block;
+    color: #65e6dc;
+    text-decoration: none;
+    margin-top: 8px;
+}
+
+footer a:hover {
+    color: #b69aff;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 600px) {
+    .hero {
+        min-height: 300px;
+        padding: 50px 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero-label {
+        font-size: 0.7rem;
+        letter-spacing: 2px;
+    }
+
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        gap: 18px;
+    }
+}
+
+/* PORTFOLIO VISUAL IMPROVEMENTS */
+
+#about p {
+    max-width: 850px;
+    color: #c6c9e3;
+    margin-bottom: 12px;
+    font-size: 1.05rem;
+}
+
+.project-card {
+    background: linear-gradient(145deg, #202947, #191e35);
+    border: 1px solid #57428a;
+    border-radius: 14px;
+    padding: 18px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(128, 90, 213, 0.2);
+}
+
+.project-card img {
+    height: 240px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.project-card h3 {
+    margin-top: 5px;
+}
+
+nav a {
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #65e6dc;
+}
+
+@media (max-width: 600px) {
+    .project-card img {
+        height: 210px;
+    }
+}
