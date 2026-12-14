@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="tr">
 <head>
@@ -8,20 +7,24 @@
     <title>Ece Dönmez | Game Artist Portfolio</title>
     <link rel="icon" type="image/jpeg" href="images/icon.jpg">
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
-
 <body>
-
     <header class="hero">
         <div class="hero-content">
-            <p class="hero-label">DIGITAL GAME DESIGN & 3D ART</p>
+            <p class="hero-label">DIGITAL GAME DESIGN &amp; 3D ART</p>
             <h1>Ece Dönmez</h1>
-            <p class="hero-subtitle">
-                Creating worlds, characters and visual experiences.
-            </p>
+            <p class="hero-subtitle">Creating worlds, characters and visual experiences.</p>
             <a class="hero-button" href="#projects">Explore My Work</a>
         </div>
     </header>
+
+    <div class="utility-bar">
+        <button type="button" id="themeToggle" class="theme-toggle"
+                aria-label="Change color theme" aria-pressed="false">
+            Switch to Light Mode
+        </button>
+    </div>
 
     <nav aria-label="Ana navigasyon">
         <a href="#about">About Me</a>
@@ -31,87 +34,51 @@
     </nav>
 
     <main>
-
         <section id="about">
             <h2>About Me</h2>
             <p>
                 I am a Digital Game Design student interested in 3D art,
-                environment design and visual storytelling.
-                I enjoy creating digital assets and exploring the artistic
-                side of game development.
+                environment design and visual storytelling. I enjoy creating
+                digital assets and exploring the artistic side of game development.
             </p>
             <p>
-                My goal is to develop immersive visual experiences
-                through 3D modeling, illustration and game art.
+                My goal is to develop immersive visual experiences through
+                3D modeling, illustration and game art.
             </p>
         </section>
 
         <section id="skills">
-            <h2>Skills & Tools</h2>
-
+            <h2>Skills &amp; Tools</h2>
             <div class="skills-container">
-                <div class="skill-item">
-                    <h3>3D Modeling</h3>
-                    <p>Blender, Autodesk Maya</p>
-                </div>
-
-                <div class="skill-item">
-                    <h3>Texturing</h3>
-                    <p>Substance Painter</p>
-                </div>
-
-                <div class="skill-item">
-                    <h3>Game Engines</h3>
-                    <p>Unreal Engine 5, Unity</p>
-                </div>
-
-                <div class="skill-item">
-                    <h3>Visual Arts</h3>
-                    <p>2D Illustration, Digital Art</p>
-                </div>
+                <div class="skill-item"><h3>3D Modeling</h3><p>Blender, Autodesk Maya</p></div>
+                <div class="skill-item"><h3>Texturing</h3><p>Substance Painter</p></div>
+                <div class="skill-item"><h3>Game Engines</h3><p>Unreal Engine 5, Unity</p></div>
+                <div class="skill-item"><h3>Visual Arts</h3><p>2D Illustration, Digital Art</p></div>
             </div>
         </section>
 
         <section id="projects">
             <h2>Selected Works</h2>
-
             <div class="project-card">
-                <img src="images/proje1.png"
-                     alt="Ece Dönmez'in birinci 3D modelleme çalışması">
+                <img src="images/proje1.png" alt="Ece Dönmez'in birinci 3D modelleme çalışması">
                 <h3>3D Asset Design</h3>
-                <p>
-                    A 3D modeling project focused on digital asset creation
-                    and visual design.
-                </p>
+                <p>A 3D modeling project focused on digital asset creation and visual design.</p>
                 <span>3D Modeling · Game Art</span>
             </div>
-
             <div class="project-card">
-                <img src="images/proje2.jpg"
-                     alt="Ece Dönmez tarafından çizilmiş 2D taverna illüstrasyonu">
+                <img src="images/proje2.jpg" alt="Ece Dönmez tarafından çizilmiş 2D taverna illüstrasyonu">
                 <h3>Tavern Illustration</h3>
-                <p>
-                    A 2D illustration exploring environment design,
-                    atmosphere and visual storytelling.
-                </p>
+                <p>A 2D illustration exploring environment design, atmosphere and visual storytelling.</p>
                 <span>2D Art · Illustration</span>
             </div>
-
             <div class="project-card">
-                <img src="images/proje3.png"
-                     alt="Ece Dönmez'in ikinci 3D modelleme çalışması">
-                <h3>3D Environment & Assets</h3>
-                <p>
-                    A 3D art project exploring modeling and
-                    environment asset creation.
-                </p>
+                <img src="images/proje3.png" alt="Ece Dönmez'in ikinci 3D modelleme çalışması">
+                <h3>3D Environment &amp; Assets</h3>
+                <p>A 3D art project exploring modeling and environment asset creation.</p>
                 <span>3D Modeling · Environment Art</span>
             </div>
-
             <div class="portfolio-link">
-                <a href="https://www.artstation.com/ecednmz"
-                   target="_blank"
-                   rel="noopener noreferrer">
+                <a href="https://www.artstation.com/ecednmz" target="_blank" rel="noopener noreferrer">
                     Explore more on ArtStation →
                 </a>
             </div>
@@ -119,37 +86,37 @@
 
         <section id="contact">
             <h2>Get in Touch</h2>
-            <p>
-                Interested in my work or want to collaborate?
-                Feel free to leave a message.
-            </p>
-
-            <form>
+            <p>Interested in my work or want to collaborate? Feel free to leave a message.</p>
+            <form id="contactForm" novalidate>
                 <label for="name">Your Name</label>
-                <input type="text" id="name" name="name"
-                       placeholder="Enter your name" required>
+                <input type="text" id="name" name="name" placeholder="Enter your name"
+                       autocomplete="name" required>
 
                 <label for="email">Your Email</label>
-                <input type="email" id="email" name="email"
-                       placeholder="Enter your email" required>
+                <input type="email" id="email" name="email" placeholder="Enter your email"
+                       autocomplete="email" required>
 
                 <label for="message">Your Message</label>
-                <textarea id="message" name="message"
-                          placeholder="Write your message"
-                          rows="5" required></textarea>
+                <textarea id="message" name="message" placeholder="Write your message"
+                          rows="5" maxlength="500" required></textarea>
+                <p id="characterCount" class="character-count" aria-live="polite">
+                    0 / 500 characters
+                </p>
 
+                <p class="privacy-note">
+                    This is a demonstration form. Your entries are checked in this browser
+                    only; they are not sent to a server or stored.
+                </p>
                 <button type="submit">Send Message</button>
+                <p id="formFeedback" class="form-feedback" role="status" aria-live="polite"></p>
             </form>
         </section>
-
     </main>
 
     <footer>
         <p>© 2026 Ece Dönmez. All rights reserved.</p>
-        <a href="https://www.artstation.com/ecednmz"
-           target="_blank"
+        <a href="https://www.artstation.com/ecednmz" target="_blank"
            rel="noopener noreferrer">ArtStation</a>
     </footer>
-
 </body>
 </html>
